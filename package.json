@@ -1,0 +1,14 @@
+{
+  "name": "3d-roompure-css-art",
+  "version": "1.0.0",
+  "description": "3D Room CSS Art",
+  "main": "index.html",
+  "scripts": {
+    "dev": "vite dist",
+    "build": "vite build dist",
+    "preview": "vite preview dist"
+  },
+  "devDependencies": {
+    "vite": "^5.0.0"
+  }
+}
